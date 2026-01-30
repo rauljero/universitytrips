@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNIVERSITY TRIPS | Agencia de Viajes</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body {
+      background: #f5f7fa;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 1rem; }
+    header p { font-size: 1.3rem; max-width: 600px; }
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      color: white;
+      z-index: 1000;
+    }
+    nav a { color: white; margin-left: 1rem; text-decoration: none; font-weight: 500; }
+    section {
+      padding: 6rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      margin-bottom: 3rem;
+      font-size: 2.3rem;
+      text-align: center;
+      color: #222;
+    }
+    section p {
+      line-height: 1.7;
+      font-size: 1.05rem;
+      color: #444;
+    }
+    .about-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .about-card {
+      background: white;
+      border-radius: 14px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .about-card h3 {
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+      color: #0072ff;
+    }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 2rem; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,.1);
+      transition: transform .3s;
+    }
+    .card:hover { transform: translateY(-8px); }
+    .card h3 { margin-bottom: .5rem; }
+    .cta {
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: white;
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 1rem 2rem;
+      background: white;
+      color: #0072ff;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer { background: #111; color: #aaa; text-align: center; padding: 2rem; }
+      html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <strong>UNIVERSITY TRIPS</strong>
+  <div>
+    <a href="#sobre-nosotros">Sobre nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#destinos">Destinos</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Descubre el mundo con nosotros</h1>
+  <p>Viajes personalizados, experiencias únicas y recuerdos que duran toda la vida.</p>
+</header>
+
+<section id="sobre-nosotros">
+  <h2>Sobre nosotros</h2>
+  <div class="about-cards">
+    <div class="about-card">
+      <h3>Quiénes somos</h3>
+      <p>Somos <strong>University Trips</strong>, una agencia de viajes enfocada en jóvenes universitarios que buscan descubrir el mundo de una forma divertida, segura y organizada.</p>
+    </div>
+    <div class="about-card">
+      <h3>Nuestra misión</h3>
+      <p>Crear experiencias inolvidables que conecten estudiantes, culturas y destinos, combinando ocio, aprendizaje y convivencia.</p>
+    </div>
+    <div class="about-card">
+      <h3>Nuestra filosofía</h3>
+      <p>Creemos que viajar es una de las mejores formas de crecer personal y académicamente, creando recuerdos que duran toda la vida.</p>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <div class="cards">
+    <div class="card"><h3>Viajes a medida</h3><p>Diseñamos tu viaje ideal según tus gustos y presupuesto.</p></div>
+    <div class="card"><h3>Paquetes exclusivos</h3><p>Ofertas únicas a destinos increíbles en todo el mundo.</p></div>
+    <div class="card"><h3>Asesoría 24/7</h3><p>Te acompañamos antes, durante y después de tu viaje.</p></div>
+  </div>
+</section>
+
+<section id="destinos" style="margin-bottom: 6rem;">
+  <h2>Destinos populares</h2>
+  <div class="cards">
+    <div class="card"><h3>Caribe</h3><p>Playas paradisíacas y relax total.</p></div>
+    <div class="card"><h3>Europa</h3><p>Cultura, historia y gastronomía.</p></div>
+    <div class="card"><h3>Asia</h3><p>Aventuras exóticas y experiencias únicas.</p></div>
+  </div>
+</section>
+
+<section class="cta" id="contacto" style="margin-top: 6rem;">
+  <h2>¿Listo para tu próxima aventura?</h2>
+  <p>Contáctanos y empieza a viajar sin preocupaciones.</p>
+  <a href="mailto:info@horizontesviajeros.com">Escríbenos</a>
+</section>
+
+<footer>
+  <p>© 2026 UNIVERSITY TRIPS · Agencia de Viajes</p>
+  <p><b>P&aacute;gina diseñada por: @Sara Montero, @Naiara Garc&iacute;a , @Sandra Gonz&aacute;lez</b></p>
+</footer>
+
+<script>
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      const targetSection = document.querySelector(targetId);
+      if (targetSection) {
+        targetSection.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
